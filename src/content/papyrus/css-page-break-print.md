@@ -4,7 +4,7 @@ description: "CSS page break print rules: force a break with break-before, avoid
 h1: "CSS page break print: force, avoid and fix page breaks"
 mainKeyword: "css page break print"
 kind: how-to
-draft: true
+draft: false
 published: 2026-12-01
 updated: 2026-12-01
 author: n-uf
