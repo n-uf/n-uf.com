@@ -4,7 +4,7 @@ description: "A React log viewer component: harbuz's HarbuzTerminal filters entr
 h1: "React log viewer component: filter, pause and copy your logs"
 mainKeyword: "react log viewer component"
 kind: use-case
-draft: true
+draft: false
 published: 2026-12-02
 updated: 2026-12-02
 author: n-uf
