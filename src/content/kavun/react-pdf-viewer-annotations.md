@@ -4,7 +4,7 @@ description: "React PDF viewer annotations with kavun: annotations and findings 
 h1: "React PDF viewer annotations: panels that list, jump and export"
 mainKeyword: "react pdf viewer annotations"
 kind: use-case
-draft: true
+draft: false
 published: 2026-12-04
 updated: 2026-12-04
 author: n-uf
