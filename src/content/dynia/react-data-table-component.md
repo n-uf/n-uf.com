@@ -4,7 +4,7 @@ description: "A React data table component for dashboards: dynia's DataTable dra
 h1: "React data table component: a dense table without a grid library"
 mainKeyword: "react data table component"
 kind: how-to
-draft: true
+draft: false
 published: 2026-12-06
 updated: 2026-12-06
 author: n-uf
