@@ -4,7 +4,7 @@ description: "Playwright generate PDF from HTML, step by step in Node: launch Ch
 h1: "Playwright generate PDF from HTML: script, options, checks"
 mainKeyword: "playwright generate pdf from html"
 kind: how-to
-draft: true
+draft: false
 published: 2026-12-08
 updated: 2026-12-08
 author: n-uf
