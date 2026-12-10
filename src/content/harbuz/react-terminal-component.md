@@ -4,7 +4,7 @@ description: "A React terminal component is an emulator like xterm.js or a log s
 h1: "React terminal component: an emulator or a log shell?"
 mainKeyword: "react terminal component"
 kind: comparison
-draft: true
+draft: false
 published: 2026-12-10
 updated: 2026-12-10
 author: n-uf
