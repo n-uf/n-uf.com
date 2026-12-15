@@ -4,7 +4,7 @@ description: "React to PDF, four ways: react-pdf, the print dialog, html2canvas 
 h1: "React to PDF: four ways compared"
 mainKeyword: "react to pdf"
 kind: comparison
-draft: true
+draft: false
 published: 2026-12-15
 updated: 2026-12-15
 author: n-uf
