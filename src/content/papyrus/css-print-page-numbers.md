@@ -5,8 +5,8 @@ h1: "CSS print page numbers with counter(page), footers and fixed sheets"
 mainKeyword: "css print page numbers"
 kind: how-to
 draft: true
-published: 2026-12-29
-updated: 2026-12-29
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "CSS print page numbers go in an `@page` margin box: `content: counter(page)`, and `counter(pages)` for the total."

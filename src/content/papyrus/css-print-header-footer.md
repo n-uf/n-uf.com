@@ -5,8 +5,8 @@ h1: "CSS print header and footer on every printed page"
 mainKeyword: "css print header and footer"
 kind: how-to
 draft: true
-published: 2026-12-22
-updated: 2026-12-22
+published: 2027-03-01
+updated: 2027-03-01
 author: n-uf
 takeaways:
   - "Three things can repeat on every printed page: a `position: fixed` box, an `@page` margin box such as `@top-center`, and a table's `thead` and `tfoot` where the browser repeats them."
