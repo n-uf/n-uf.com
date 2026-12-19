@@ -8,15 +8,15 @@
     "pages": 8
   },
   "css-print-header-footer": {
-    "bytes": 313409,
+    "bytes": 313497,
     "pages": 9
   },
   "css-print-page-numbers": {
-    "bytes": 361473,
+    "bytes": 361469,
     "pages": 9
   },
   "html-to-pdf-nodejs": {
-    "bytes": 343472,
+    "bytes": 343605,
     "pages": 10
   },
   "playwright-pdf-from-html": {
@@ -28,7 +28,7 @@
     "pages": 10
   },
   "wkhtmltopdf-alternative": {
-    "bytes": 516563,
+    "bytes": 516561,
     "pages": 10
   }
 }
