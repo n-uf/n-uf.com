@@ -1,0 +1,18 @@
+# Settings for nuf (checks on a rented machine) on n-uf/n-uf.com.
+# `full` mirrors .github/workflows/ci.yml (job test-and-build): install, script tests, production build with drafts hidden.
+# Every dependency is public on npmjs.org. No secrets, no live-site requests.
+version: 1
+base_branch: main
+ceilings: { total: 12m }
+runtime:
+  node: "24.24.0"     # .nvmrc says 24
+  pnpm: "10.34.9"     # same as ci.yml
+env:
+  CI: "1"
+  ASTRO_TELEMETRY_DISABLED: "1"
+checks:
+  full:
+    - { name: python, run: [python3, --version], timeout: 1m, proving: false } # the publish guard's test calls python3
+    - { name: install, run: [pnpm, install, --frozen-lockfile], timeout: 3m, proving: false }
+    - { name: test, run: [pnpm, test], timeout: 3m, proving: true }
+    - { name: build, run: [pnpm, build], timeout: 4m, proving: true }
