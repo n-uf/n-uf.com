@@ -69,6 +69,17 @@ export const projects: readonly Project[] = [
     status: "live",
   },
   {
+    id: "doodl-notes",
+    name: "doodl-notes",
+    tagline:
+      "Website annotation tool you embed with one script tag: draw on the live page, the mark is the note, copy the notes for your AI coding agent.",
+    description:
+      "Notes stay in the browser. Not on npm yet: build it from source. Licence: PolyForm Perimeter 1.0.1.",
+    url: "https://doodl-notes.n-uf.com",
+    repo: "https://github.com/n-uf/doodl",
+    status: "live",
+  },
+  {
     id: "debugsy",
     name: "debugsy",
     tagline:
