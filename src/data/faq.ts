@@ -119,7 +119,7 @@ export const homeFaq: readonly FaqItem[] = [
   {
     q: 'Is n-uf stable?',
     a: [
-      'No, n-uf tools are not yet stable. The READMEs of nine of the ten public projects carry a "Not yet stable" notice, and version numbers are dates (YY.M.R), not semantic versions, so any release may change how a tool works. Report problems as GitHub issues, for example at ',
+      'No, n-uf tools are not yet stable. The READMEs of all ten public projects carry a "Not yet stable" notice, and version numbers are dates (YY.M.R), not semantic versions, so any release may change how a tool works. Report problems as GitHub issues, for example at ',
       issues('hypr-tiling'),
       ' or ',
       issues('doodl'),

@@ -91,7 +91,7 @@ test("source answer: public source and not-public source, as the project entries
 
 test("stability answer links the issues pages of projects with a public repository", () => {
   const item = answerOf("Is n-uf stable?");
-  assert.ok(answerText(item.a).includes("nine of the ten public projects"));
+  assert.ok(answerText(item.a).includes("all ten public projects"));
   for (const link of links(item)) {
     const repo = publicSource.find((project) => link.href === `${project.repo}/issues`);
     assert.ok(repo, link.href);
