@@ -1,0 +1,10 @@
+{
+  "origin": "https://n-uf.com",
+  "build": ["pnpm", "build"],
+  "publish": "scripts/publish-due.mjs",
+  "content": "src/content",
+  "canonicalSlash": false,
+  "stub": ["/_vercel/"],
+  "exclude": ["/papyrus-samples/"],
+  "faqQuestions": [".faq h3"]
+}
