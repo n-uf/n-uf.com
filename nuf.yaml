@@ -1,12 +1,15 @@
 # Settings for nuf (checks on a rented machine) on n-uf/n-uf.com.
 # `full` mirrors .github/workflows/ci.yml (job test-and-build): install, script tests, production build with drafts hidden.
 # Every dependency is public on npmjs.org. No secrets, no live-site requests.
+# `sweep` builds the site as it will be on each publishing day and checks every page in a browser
+# (scripts/site-sweep.mjs, settings in scripts/site-sweep.json). `sweep-1` and `sweep-2` share the days.
 version: 1
 base_branch: main
-ceilings: { total: 12m }
+ceilings: { total: 19m }
 runtime:
   node: "24.24.0"     # .nvmrc says 24
   pnpm: "10.34.9"     # same as ci.yml
+  playwright_shell: true     # the browser for `sweep`; its version follows playwright-core in package.json
 env:
   CI: "1"
   ASTRO_TELEMETRY_DISABLED: "1"
@@ -16,3 +19,12 @@ checks:
     - { name: install, run: [pnpm, install, --frozen-lockfile], timeout: 3m, proving: false }
     - { name: test, run: [pnpm, test], timeout: 3m, proving: true }
     - { name: build, run: [pnpm, build], timeout: 4m, proving: true }
+  sweep:
+    - install
+    - { name: sweep, run: [node, scripts/site-sweep.mjs], timeout: 14m, proving: true }
+  sweep-1:
+    - install
+    - { name: sweep-1, run: [node, scripts/site-sweep.mjs, --split, days, --part, 1/2], timeout: 14m, proving: true }
+  sweep-2:
+    - install
+    - { name: sweep-2, run: [node, scripts/site-sweep.mjs, --split, days, --part, 2/2], timeout: 14m, proving: true }
