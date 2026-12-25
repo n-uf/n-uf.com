@@ -83,7 +83,7 @@ export const homeFaq: readonly FaqItem[] = [
       site('cl_quick'),
       ' and ',
       site('machine-transfer'),
-      ". cl_quick's first release is not out yet.",
+      '.',
     ],
   },
   {
