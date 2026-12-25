@@ -193,6 +193,12 @@
   margin: 0 0 14px;
 }
 
+/* A source may be named by a long address: on a phone it must break. Here and not in article.css, which the
+   Papyrus PDFs are built from. */
+.article .sources li {
+  overflow-wrap: anywhere;
+}
+
 /* Phones: 44 px taps for the links in the lists */
 @media screen and (max-width: 640px) {
   .article .leaf-body .guides-list a,
