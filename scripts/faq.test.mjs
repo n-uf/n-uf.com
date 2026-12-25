@@ -53,8 +53,8 @@ for (const [page, items, min, max] of [
 
 test("every listed project is named and linked to its site in the tools answer", () => {
   const item = answerOf("What tools does n-uf make?");
-  assert.equal(listed.length, 12, "the answers say twelve projects: rewrite them");
-  assert.match(answerText(item.a), /^n-uf makes twelve tools/);
+  assert.equal(listed.length, 13, "the answers say thirteen projects: rewrite them");
+  assert.match(answerText(item.a), /^n-uf makes thirteen tools/);
   // the answer groups them by kind (libraries, annotation tool, UI kits, apps, skill), so the order differs from the data's
   const byName = (a, b) => a[0].localeCompare(b[0]);
   assert.deepEqual(
@@ -67,31 +67,31 @@ test("licence answer: each group of projects, as the project entries say", () =>
   const text = answerText(answerOf("Is n-uf free?").a);
   assert.ok(polyform.length > 0 && mit.length > 0 && unlicensed.length > 0);
   assert.ok(text.includes(`${joined(names(polyform))} use PolyForm Perimeter 1.0.1`), "PolyForm group");
-  assert.ok(text.includes(`${joined(names(mit))} is MIT`), "MIT group");
+  assert.ok(text.includes(`${joined(names(mit))} are MIT`), "MIT group");
   assert.ok(text.includes(`${joined(names(unlicensed))} have no public source yet`), "no-licence group");
-  assert.equal(publicSource.length, 9, "the answer says the nine with public source: rewrite it");
-  assert.ok(text.includes("the nine with public source are free to use"));
+  assert.equal(publicSource.length, 10, "the answer says the ten with public source: rewrite it");
+  assert.ok(text.includes("the ten with public source are free to use"));
 });
 
 test("source answer: public source and not-public source, as the project entries say", () => {
   const item = answerOf("Is n-uf open source?");
   const text = answerText(item.a);
-  assert.ok(text.includes("nine of the twelve"), "count");
-  assert.equal(publicSource.length, 9);
+  assert.ok(text.includes("ten of the thirteen"), "count");
+  assert.equal(publicSource.length, 10);
   assert.equal(privateSource.length, 3);
   for (const project of privateSource) assert.match(project.description, /Source not public yet/);
   assert.ok(text.includes(`${joined(names(privateSource))} say their source is not public yet`));
-  // the PolyForm projects link to their repositories; the MIT one is named in the first sentence
+  // the PolyForm projects link to their repositories; the MIT ones are named in the first sentence
   assert.deepEqual(
     links(item).map((link) => [link.text, link.href]),
     polyform.map((project) => [project.name, project.repo]),
   );
-  assert.ok(text.includes(`only one of them, ${mit[0].name}, is MIT-licensed`));
+  assert.ok(text.includes(`two of them, ${joined(names(mit))}, are MIT-licensed`));
 });
 
 test("stability answer links the issues pages of projects with a public repository", () => {
   const item = answerOf("Is n-uf stable?");
-  assert.ok(answerText(item.a).includes("nine public projects"));
+  assert.ok(answerText(item.a).includes("nine of the ten public projects"));
   for (const link of links(item)) {
     const repo = publicSource.find((project) => link.href === `${project.repo}/issues`);
     assert.ok(repo, link.href);
