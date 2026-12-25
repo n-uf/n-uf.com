@@ -80,6 +80,18 @@ export const projects: readonly Project[] = [
     status: "live",
   },
   {
+    id: "phone-sim",
+    name: "phone-sim",
+    tagline:
+      "CSS phone frame for a live web page on the desktop, in 2D or 3D, with the mouse as the finger.",
+    description:
+      "For HTML, React, Vue, Svelte and Astro. No dependencies. Licence: MIT.",
+    url: "https://phone-sim.n-uf.com",
+    repo: "https://github.com/n-uf/phone-sim",
+    npm: ["@n-uf/phone-sim"],
+    status: "live",
+  },
+  {
     id: "debugsy",
     name: "debugsy",
     tagline:
