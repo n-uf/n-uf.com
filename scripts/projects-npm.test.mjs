@@ -9,6 +9,7 @@ const published = {
   "hypr-tiling": ["@n-uf/hypr-tiling"],
   motion: ["@n-uf/motion", "@n-uf/placement", "@n-uf/docking"],
   doodl: ["@n-uf/doodl"],
+  "phone-sim": ["@n-uf/phone-sim"],
   debugsy: ["@n-uf/debugsy"],
   papyrus: ["@n-uf/papyrus", "@n-uf/papyrus-react"],
 };

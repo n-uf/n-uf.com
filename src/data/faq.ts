@@ -57,7 +57,7 @@ export const homeFaq: readonly FaqItem[] = [
   {
     q: 'What tools does n-uf make?',
     a: [
-      'n-uf makes twelve tools: five developer libraries, a website annotation tool, three React UI kits, two Mac apps for Claude and a Claude Code skill. Each has its own page. They are ',
+      'n-uf makes thirteen tools: six developer libraries, a website annotation tool, three React UI kits, two Mac apps for Claude and a Claude Code skill. Each has its own page. They are ',
       site('hypr-tiling'),
       ', ',
       site('motion'),
@@ -67,6 +67,8 @@ export const homeFaq: readonly FaqItem[] = [
       site('debugsy'),
       ', ',
       site('papyrus'),
+      ', ',
+      site('phone-sim'),
       ', ',
       site('doodl-notes'),
       ', ',
@@ -87,15 +89,15 @@ export const homeFaq: readonly FaqItem[] = [
   {
     q: 'Is n-uf free?',
     a: [
-      'Yes: none of the tools is sold, and the nine with public source are free to use. hypr-tiling, motion, DOODL, doodl-notes, debugsy, papyrus, cl_audit and cl_quick use ',
+      'Yes: none of the tools is sold, and the ten with public source are free to use. hypr-tiling, motion, DOODL, doodl-notes, debugsy, papyrus, cl_audit and cl_quick use ',
       polyform,
-      ', which lets you use, change and share them, but not to build a competing product. machine-transfer is MIT. harbuz, kavun and dynia have no public source yet.',
+      ', which lets you use, change and share them, but not to build a competing product. phone-sim and machine-transfer are MIT. harbuz, kavun and dynia have no public source yet.',
     ],
   },
   {
     q: 'Is n-uf open source?',
     a: [
-      'Partly: nine of the twelve projects have public source, and only one of them, machine-transfer, is MIT-licensed open source. The other eight, ',
+      'Partly: ten of the thirteen projects have public source, and two of them, phone-sim and machine-transfer, are MIT-licensed open source. The other eight, ',
       repo('hypr-tiling'),
       ', ',
       repo('motion'),
@@ -117,7 +119,7 @@ export const homeFaq: readonly FaqItem[] = [
   {
     q: 'Is n-uf stable?',
     a: [
-      'No, n-uf tools are not yet stable. The READMEs of the nine public projects carry a "Not yet stable" notice, and version numbers are dates (YY.M.R), not semantic versions, so any release may change how a tool works. Report problems as GitHub issues, for example at ',
+      'No, n-uf tools are not yet stable. The READMEs of nine of the ten public projects carry a "Not yet stable" notice, and version numbers are dates (YY.M.R), not semantic versions, so any release may change how a tool works. Report problems as GitHub issues, for example at ',
       issues('hypr-tiling'),
       ' or ',
       issues('doodl'),
